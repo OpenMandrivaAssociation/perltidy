@@ -1,7 +1,7 @@
 Summary:	Script which indents and reformats Perl script
 Name:		perltidy
-Version:	20170521
-Release:	3
+Version:	20260705
+Release:	1
 License:	GPLv2
 Group:		Text tools
 Url:		https://perltidy.sourceforge.net
@@ -16,7 +16,7 @@ make them easier to read. If you write Perl scripts, or spend much time
 reading them, you will probably find it useful.
 
 %prep
-%setup -qn Perl-Tidy-%{version}
+%setup -qn Perl-Tidy-%{version} -n Perl-Tidy-20260705
 
 %build
 %__perl Makefile.PL INSTALLDIRS=vendor
