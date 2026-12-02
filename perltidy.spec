@@ -4,7 +4,7 @@ Version:	20260705
 Release:	1
 License:	GPLv2
 Group:		Text tools
-Url:		https://perltidy.sourceforge.net
+Url:		https://perltidy.sourceforge.net/
 Source0:	http://prdownloads.sourceforge.net/perltidy/Perl-Tidy-%{version}.tar.gz
 BuildArch:	noarch
 BuildRequires:	make
